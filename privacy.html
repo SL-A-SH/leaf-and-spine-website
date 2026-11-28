@@ -110,7 +110,7 @@
   <main>
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 23, 2026</p>
+    <p class="updated">Last updated: November 28, 2026</p>
     <div class="rule"></div>
 
     <p>Leaf &amp; Spine was built on a simple idea: your reading life belongs to you.
@@ -215,6 +215,17 @@
       <li>Nothing about the search is sent to us</li>
     </ul>
 
+    <h2>Looking Up a Word</h2>
+    <p>When you select a word in a book and tap Define, the app fetches its definition. Nothing is looked up unless you tap Define.</p>
+    <ul>
+      <li>An English word is sent to the Free Dictionary API (dictionaryapi.dev)</li>
+      <li>A word in Arabic or Hebrew letters is sent to Wiktionary (en.wiktionary.org), run by the Wikimedia Foundation, with the app's name, as Wikimedia asks apps to send. Its handling of requests is covered by the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation's privacy policy</a></li>
+      <li>Only the word is sent. The sentence around it, the book and the rest of your library are not</li>
+      <li>Both services receive the request as they would from a web browser, including your IP address</li>
+      <li>If you open the word on a dictionary website instead, it opens in your browser, and that website's own policy applies</li>
+      <li>Nothing about the look-up is sent to us</li>
+    </ul>
+
     <h2>Adding Books Without a File</h2>
     <p>You can add a book you are reading elsewhere, such as a paperback or a library loan, by searching for it, by typing it in, or by scanning its barcode.</p>
     <ul>
@@ -281,6 +292,7 @@
       <li>Sentry</li>
       <li>Open Library and the Internet Archive (book details, covers and free books)</li>
       <li>Google ML Kit (barcode scanning on Android, only if you scan a barcode)</li>
+      <li>Free Dictionary API and Wiktionary (word definitions, only if you tap Define)</li>
       <li>Project Gutenberg (via Gutendex), Standard Ebooks and LibriVox (free books and audiobooks)</li>
       <li>Servers you connect yourself, and KOReader's sync server (only if you use them)</li>
     </ul>
