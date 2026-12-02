@@ -97,7 +97,7 @@ base: '/',
 
 Don't forget to update the contact email in the Privacy Policy section of the website. Currently set to: `contact@leafandspine.com`
 
-Edit this in `src/App.jsx` at line 53.
+Edit this in `privacy.html`, the page that is published (`tools/build-dist.mjs` copies it into `dist/`).
 
 ## Technologies Used
 
