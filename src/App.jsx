@@ -30,7 +30,7 @@ function App() {
               <li>Anonymous user IDs (Firebase Authentication)</li>
               <li>Purchase history (stored locally and in Firebase)</li>
               <li>Device identifiers for push notifications (Expo Push Token)</li>
-              <li>Crash reports, if you leave them enabled (stack traces, device model, OS version, app version)</li>
+              <li>Crash reports, if you leave them enabled (stack traces, device model, OS version, app version, recent screen and system events)</li>
             </ul>
           </section>
 
@@ -69,6 +69,7 @@ function App() {
               <li>The technical stack trace of the failure</li>
               <li>Your device model, operating system version, and app version</li>
               <li>Which screen you were on, and the type of book open (PDF, EPUB, or audiobook)</li>
+              <li>A short trail of what happened in the app just before the failure, each with the time: the technical names of the screens that opened and closed (for example &ldquo;RNSScreen&rdquo;), and system and device events such as the keyboard showing or hiding, the screen rotating, or the network connection changing. It never includes text from your books or anything you typed</li>
             </ul>
             A crash report never contains:
             <ul>
