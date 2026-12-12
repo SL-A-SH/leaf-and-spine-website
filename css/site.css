@@ -1,4 +1,4 @@
-/* Hallmark · shape: Feature Stack (swapped from Map / Diagram: a reading app has no spatial system to map) · genre: editorial · theme: Newsprint (deal 3/3, seed leaf-spine-calm-premium-7264·a6a4a701·2026-12-12·r0) · job: try · draw: 2dd30e
+/* Hallmark · shape: Feature Stack (swapped from Map / Diagram: a reading app has no spatial system to map) · genre: editorial · theme: Night library (adapted from Newsprint at the owner's request; deal 3/3, seed leaf-spine-calm-premium-7264·a6a4a701·2026-12-12·r0) · job: try · draw: 2dd30e
  * hero: Settled (text on six columns, the reading-room loop on the other side) · nav: edge-aligned (swapped from search-led: the site has six pages, nothing to search) · footer: index columns · imagery: the product, 7 screens and 4 reading rooms cut from the App Store preview, 2 film stills on the guide · signature: the four reading rooms playing in the hero, in colour on a newsprint page
  * axes: light/slab-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R (rhythm), the two feature stacks share a skeleton, so the rooms band and the habit split sit between them */
@@ -19,10 +19,11 @@
   --measure: 65ch;
   --frame-phone: 886 / 1500;
   --frame-card: 732 / 1482;
-  --color-paper-dim: oklch(86% 0.012 88);
-  --color-paper-faint: oklch(78% 0.012 88);
-  --color-ink-rule: oklch(40% 0.012 60);
-  --color-scrim: oklch(17% 0.012 60 / 0.82);
+  --color-paper-dim: oklch(80% 0.012 85);
+  --color-paper-faint: oklch(66% 0.012 85);
+  --color-ink-rule: oklch(32% 0.01 60);
+  --color-scrim: oklch(8% 0.008 60 / 0.88);
+  --color-band: oklch(12% 0.008 60);
 }
 html { scroll-padding-top: calc(var(--nav-height) + var(--space-lg)); }
 body { font-size: 1.0625rem; }
@@ -114,15 +115,15 @@ a:hover { text-decoration-thickness: 2px; }
 [data-kind="product"] > img { filter: none; }
 
 /* The ink band: the four reading rooms */
-.band-ink { background: var(--color-ink); color: var(--color-paper); }
-.band-ink :focus-visible { outline-color: var(--color-paper); }
+.band-ink { background: var(--color-band); color: var(--color-ink); }
+.band-ink :focus-visible { outline-color: var(--color-focus); }
 .band-ink .lead, .band-ink p { color: var(--color-paper-dim); }
-.band-ink a { color: var(--color-paper); text-decoration-color: var(--color-accent); }
+.band-ink a { color: var(--color-ink); text-decoration-color: var(--color-accent); }
 .rooms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); margin: 0; padding: 0; list-style: none; }
 .rooms figure { margin: 0; display: grid; gap: var(--space-sm); }
 .rooms .slot { aspect-ratio: var(--frame-phone); background: var(--color-ink-2); }
 .rooms figcaption { display: grid; gap: var(--space-2xs); border-top: var(--rule-hair) solid var(--color-ink-rule); padding-top: var(--space-sm); }
-.rooms figcaption b { font: 700 var(--text-title)/1.2 var(--font-display); color: var(--color-paper); }
+.rooms figcaption b { font: 700 var(--text-title)/1.2 var(--font-display); color: var(--color-ink); }
 .rooms figcaption span { font-size: var(--text-sm); color: var(--color-paper-faint); }
 .head--split { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: var(--space-3xl); align-items: end; }
 @media (max-width: 60rem) { .rooms { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); } .head--split { grid-template-columns: minmax(0, 1fr); } }
@@ -203,12 +204,12 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 60rem) { .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); } .footer__about { grid-column: 1 / -1; } }
 
 /* Preview dialog */
-.preview { border: 0; padding: 0; background: var(--color-ink); max-width: min(92vw, 420px); max-height: 92svh; }
+.preview { border: 0; padding: 0; background: var(--color-band); max-width: min(92vw, 420px); max-height: 92svh; }
 .preview::backdrop { background: var(--color-scrim); }
 .preview video { width: 100%; height: auto; max-height: calc(92svh - 56px); display: block; }
-.preview__bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-xs) var(--space-md); color: var(--color-paper); font-size: var(--text-sm); }
-.preview__bar button { background: none; border: 0; color: var(--color-paper); font: 700 0.9375rem/1 var(--font-display); min-height: 40px; padding-inline: var(--space-sm); cursor: pointer; }
-.preview__bar button:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
+.preview__bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-xs) var(--space-md); color: var(--color-ink); font-size: var(--text-sm); }
+.preview__bar button { background: none; border: 0; color: var(--color-ink); font: 700 0.9375rem/1 var(--font-display); min-height: 40px; padding-inline: var(--space-sm); cursor: pointer; }
+.preview__bar button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
 /* ---------- Article pages (guides) ---------- */
 .article-hero { padding-block: var(--space-2xl) var(--space-2xl); }
