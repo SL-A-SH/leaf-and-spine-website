@@ -1,53 +1,53 @@
-# Leaf & Spine — Cinematic Scroll Website
+# Leaf & Spine website
 
-An interactive short film: five Seedance 2.0 clips, chained frame-to-frame, scrubbed
-by scroll through a canvas frame sequence with Lenis smooth scrolling.
+The marketing site for Leaf & Spine: a static site, no framework, served from GitHub Pages.
+
+## Pages
+
+| Path | What it is |
+|---|---|
+| `index.html` | Homepage: hero with the reading-room loop, the shelf, the four rooms, reading tools, the 2027 habit section, Free vs Premium, privacy, FAQ, download |
+| `reading-resolution-2027/` | Guide: how to keep a reading resolution, with a minutes-a-day calculator and a year of free classics |
+| `calibre-ebook-reader/` | Guide: Calibre's Content server, its OPDS address, and connecting it |
+| `self-hosted-ebook-reader/` | Guide: addresses for Kavita, Komga, Calibre-Web, Jellyfin, Audiobookshelf and WebDAV |
+| `epub-reader/` | Search page: the EPUB reader |
+| `audiobook-reader/` | Search page: the audiobook player |
+| `goodreads-storygraph-import/` | Guide: moving a Goodreads or StoryGraph library in, and tracking paper books |
+| `support.html`, `privacy.html` | Unchanged content, in the new design |
 
 ## Run locally
 
-Any static server from the repo root works:
-
 ```bash
-# option 1
 python -m http.server 5173
-# option 2
+# or
 npx serve -l 5173
 ```
 
-Then open http://localhost:5173
+Open http://localhost:5173
 
 ## Structure
 
-- `index.html` — the whole experience (nav, hero, pinned sections, final CTA)
-- `css/style.css` — design system: walnut / charcoal / cream / leather / brass
-- `js/main.js` — scroll engine: Lenis + canvas frame scrubbing + scene windows
-- `vendor/` — Lenis (vendored locally, no CDN needed)
-- `assets/clip1..5.mp4` — the five generated film clips
-- `assets/trailer.mp4`, `assets/poster.jpg` — built by `tools/extract.sh`
-- `frames/` — baked JPEG frame sequence + `manifest.js` (built by `tools/extract.sh`)
+- `css/site.css`: the page styles. It imports `css/tokens.css` (colours, type, spacing) and `css/base.css` (resets). Change a colour or font in `tokens.css`, not in `site.css`.
+- `js/site.js`: the hero loop (plays on screen, pauses off screen, respects reduced motion), the preview dialog, store buttons reordered on Android, and the guide's calculator.
+- `img/`: app screens and reading rooms cut from the App Store preview (`*-sm.webp` are half size), the two film stills, icons and share images.
+- `media/`: `rooms-loop` (hero, 5 s, no sound) and `app-preview.mp4` (the 30 s App Store preview, web size).
+- `fonts/`: Zilla Slab, Spectral and Libre Franklin, self-hosted, with their OFL licences.
+- `llms.txt`: a plain summary of the app for AI search tools.
 
-## Rebuild the frame sequence
-
-With `assets/clip1.mp4 … clip5.mp4` present:
+## Deploy
 
 ```bash
-bash tools/extract.sh
+npm run deploy
 ```
 
-## Scene map (film progress)
+`predeploy` runs `tools/build-dist.mjs`, which copies the pages and assets into `dist/` and inlines the CSS imports; `gh-pages` publishes `dist/`.
 
-| Window       | Clip              | Overlay                     |
-|--------------|-------------------|-----------------------------|
-| 0.00 – 0.20  | The Invitation    | Hero                        |
-| 0.20 – 0.41  | The Story         | Reading                     |
-| 0.41 – 0.61  | The Sanctuary     | Focus × 4 environments      |
-| 0.61 – 0.80  | The Reader        | Study, Habit                |
-| 0.80 – 1.00  | The Collection    | Bookshelf, Privacy          |
-| hold (x > 1) | Final frame held  | Premium grid, Final CTA     |
+## Moving to your own domain
 
-Windows were tuned to the actual rendered content (see data-in/data-out on each
-section in index.html). Frames 98–105 are a synthesized morph bridge smoothing
-the clip 1 → 2 seam.
+The absolute address `https://sl-a-sh.github.io/leaf-and-spine-website/` appears in each page's canonical link, Open Graph tags and structured data, and in `sitemap.xml`, `robots.txt` and `llms.txt`. Replace it everywhere (one find-and-replace), add a `CNAME` file with the domain, and resubmit the sitemap in Google Search Console.
 
-The previous privacy-policy React app is preserved in git history
-(and its README as `README.privacy-site.md`).
+## Swapping pictures
+
+Every picture sits in an element with `data-slot` and a `data-alt` describing what belongs there. Replace the file in `img/` with one of the same name and shape (app screens are 732 x 1482, rooms 886 x 1500), or call `hallmarkSlots({ stats: 'img/new-stats.webp' })` in the page.
+
+The previous cinematic scroll site (Lenis, frame sequence, film clips) is in git history.
