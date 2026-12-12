@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 # Public-domain EPUBs for screenshots (not part of the site)
 demo-library/
+# Local Claude Code skills and Hallmark state (tooling, not the site)
+.claude/skills/
+.hallmark/
