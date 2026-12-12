@@ -1,117 +1,55 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Leaf &amp; Spine</title>
-  <meta name="description" content="Leaf & Spine privacy policy — no account required, your library stays yours." />
-  <link rel="canonical" href="https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html" />
-  <meta name="theme-color" content="#141210" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Leaf & Spine" />
-  <meta property="og:title" content="Privacy Policy — Leaf & Spine" />
-  <meta property="og:description" content="No account required. Your library stays yours." />
-  <meta property="og:url" content="https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16 4 C 8 10 7 20 16 28 C 25 20 24 10 16 4 Z M16 8 L16 24" stroke="%23b08d57" fill="none" stroke-width="1.6"/></svg>' />
-  <style>
-    :root {
-      --walnut: #3b2a1e; --charcoal: #141210; --cream: #f2e9d8; --cream-dim: #cfc4ad;
-      --leather: #2c1d14; --brass: #b08d57; --gold: #d4af37;
-      --serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
-      --sans: "Inter", "Segoe UI", system-ui, sans-serif;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background:
-        radial-gradient(120% 90% at 50% -10%, #1e1a15 0%, var(--charcoal) 60%);
-      color: var(--cream); font-family: var(--sans); min-height: 100vh;
-    }
-    ::selection { background: rgba(176,141,87,.35); }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Leaf &amp; Spine</title>
+<meta name="description" content="Leaf &amp; Spine privacy policy, no account required, your library stays yours.">
+<link rel="canonical" href="https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html">
+<meta name="theme-color" content="#efebe2">
+<meta name="author" content="Aqeeb Rizwan">
+<meta name="apple-itunes-app" content="app-id=6758519785">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leaf &amp; Spine">
+<meta property="og:title" content="Privacy Policy | Leaf &amp; Spine">
+<meta property="og:description" content="Leaf &amp; Spine privacy policy, no account required, your library stays yours.">
+<meta property="og:url" content="https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html">
+<meta property="og:image" content="https://sl-a-sh.github.io/leaf-and-spine-website/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leaf &amp; Spine: a 3D bookshelf and the fireplace reading room">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy | Leaf &amp; Spine">
+<meta name="twitter:description" content="Leaf &amp; Spine privacy policy, no account required, your library stays yours.">
+<meta name="twitter:image" content="https://sl-a-sh.github.io/leaf-and-spine-website/img/og-home.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="img/icon-96.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/zilla-slab-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 
-    nav {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 26px clamp(22px, 4.5vw, 64px);
-    }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--cream); }
-    .brand svg { width: 22px; height: 22px; color: var(--brass); }
-    .brand span { font-family: var(--serif); font-size: 15px; letter-spacing: .34em; }
-    .brand em { font-style: normal; color: var(--brass); }
-    .back {
-      color: var(--cream-dim); text-decoration: none; font-size: 12px; letter-spacing: .22em;
-      text-transform: uppercase; position: relative; padding: 6px 0; transition: color .35s;
-    }
-    .back::after {
-      content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 100%;
-      background: var(--brass); transform: scaleX(0); transform-origin: right;
-      transition: transform .45s cubic-bezier(.2,.8,.2,1);
-    }
-    .back:hover { color: var(--cream); }
-    .back:hover::after { transform: scaleX(1); transform-origin: left; }
-
-    main { max-width: 660px; margin: 0 auto; padding: clamp(40px, 8vh, 90px) 24px 120px; }
-    .eyebrow {
-      font-size: 11.5px; letter-spacing: .5em; text-transform: uppercase; text-indent: .5em;
-      color: var(--brass); margin-bottom: 20px;
-    }
-    h1 {
-      font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 6vw, 60px);
-      line-height: 1.05; text-wrap: balance;
-    }
-    .updated {
-      margin-top: 16px; font-family: var(--serif); font-style: italic;
-      color: var(--cream-dim); font-size: 17px;
-    }
-    .rule {
-      width: 64px; height: 1px; margin: 44px 0;
-      background: linear-gradient(90deg, var(--brass), transparent);
-    }
-    h2 {
-      font-family: var(--serif); font-weight: 500; font-size: clamp(24px, 3vw, 30px);
-      margin: 46px 0 16px; display: flex; align-items: baseline; gap: 14px;
-    }
-    h2::before { content: "❧"; color: var(--brass); font-size: .72em; }
-    p, li { font-weight: 300; font-size: 15.5px; line-height: 1.85; color: var(--cream-dim); }
-    ul { list-style: none; }
-    li { padding-left: 22px; position: relative; }
-    li::before {
-      content: ""; position: absolute; left: 2px; top: .82em;
-      width: 5px; height: 5px; border-radius: 50%;
-      background: rgba(176,141,87,.65);
-    }
-    a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,175,55,.35); transition: border-color .3s; }
-    a:hover { border-color: var(--gold); }
-    .closing {
-      margin-top: 70px; padding-top: 34px; border-top: 1px solid rgba(242,233,216,.12);
-      font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--cream-dim);
-    }
-    footer {
-      display: flex; gap: 14px; justify-content: center; padding: 40px 20px;
-      font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: rgba(242,233,216,.4);
-    }
-    footer .dot { color: var(--brass); }
-  </style>
 </head>
 <body>
-
-  <nav>
-    <a class="brand" href="index.html">
-      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M16 3 C 8 9 7 19 16 29 C 25 19 24 9 16 3 Z" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M16 8 L 16 25" stroke="currentColor" stroke-width="1.2"/>
-      </svg>
-      <span>LEAF <em>&amp;</em> SPINE</span>
-    </a>
-    <a class="back" href="index.html">← Back to the library</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+ <div class="container nav__inner">
+  <a class="wordmark" href="./" aria-label="Leaf &amp; Spine, home"><img src="img/icon-96.png" alt="" width="32" height="32">Leaf &amp; Spine</a>
+  <nav aria-label="Main">
+   <ul class="nav__links">
+    <li class="nav__hide"><a href="./#rooms">Reading rooms</a></li>
+    <li class="nav__hide"><a href="./#premium">Premium</a></li>
+    <li class="nav__hide"><a href="reading-resolution-2027/">2027 reading guide</a></li>
+    <li class="nav__hide"><a href="support.html">Support</a></li>
+    <li><a class="btn btn--primary btn--small" href="./#download">Download</a></li>
+   </ul>
   </nav>
-
-  <main>
-    <p class="eyebrow">Privacy</p>
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 2, 2026</p>
-    <div class="rule"></div>
+ </div>
+</header>
+<main id="main"><header class="page-head"><div class="container statement"><h1>Privacy Policy</h1><p class="updated">Last updated: December 2, 2026</p></div></header><div class="container"><hr class="rule--double"></div><div class="container doc"><div class="prose prose--legacy">
+    
 
     <p>Leaf &amp; Spine was built on a simple idea: your reading life belongs to you.
        No account is required, and no personal information is collected. This page
@@ -148,7 +86,7 @@
     <h2>Crash Reports</h2>
     <p>When the app closes unexpectedly, it can send a report so the fault can be found and fixed. This is on by default and can be turned off at any time in Settings › Privacy › Send crash reports.</p>
     <br>
-    <h4>A crash report contains:</h4>
+    <h3>A crash report contains:</h3>
     <ul>
       <li>The technical stack trace of the failure</li>
       <li>Your device model, manufacturer, operating system version, and app version</li>
@@ -160,7 +98,7 @@
       <li>An approximate location (country, region and city), which our crash reporting provider works out from the connection the report arrives on. Your IP address itself is not stored</li>
     </ul>
     <br>
-    <h4>A crash report never contains:</h4>
+    <h3>A crash report never contains:</h3>
     <ul>
       <li>The titles, authors, contents, or file names of your books</li>
       <li>Your highlights, notes, drawings, or reading progress</li>
@@ -175,19 +113,19 @@
     <h2>Google Drive Backup</h2>
     <p>Backup and restore is optional. Nothing is sent to Google Drive unless you start a backup or restore yourself.</p>
     <br>
-    <h4>When you sign in with Google:</h4>
+    <h3>When you sign in with Google:</h3>
     <ul>
       <li>Google shares your name, email address and profile picture with the app to complete sign-in. These stay on your device and are not sent to us</li>
       <li>The app asks only for access to files it creates in your Drive. It cannot see, open or change any other file in your Google Drive</li>
     </ul>
     <br>
-    <h4>What a backup contains:</h4>
+    <h3>What a backup contains:</h3>
     <ul>
       <li>A backup file (leaf_and_spine_backup.json) with your library details, highlights, notes, drawings, reading progress, shelves and reading settings, plus your device's platform and model so you can tell backups apart</li>
       <li>If you choose to include them, copies of your book files, kept in a folder named "Leaf &amp; Spine Books"</li>
     </ul>
     <br>
-    <h4>How it is handled:</h4>
+    <h3>How it is handled:</h3>
     <ul>
       <li>Backups go directly from your device to your Google Drive. They never pass through or are stored on our servers, and we cannot read them</li>
       <li>Your Google data is used only to back up and restore your library. It is never sold, shared, used for advertising, or used to train AI models</li>
@@ -264,14 +202,14 @@
     <h2>KOReader Sync</h2>
     <p>If you sign in to KOReader sync, your place in your books is kept in step with KOReader on your other devices. Nothing is sent unless you sign in.</p>
     <br>
-    <h4>What is sent to the sync server you choose:</h4>
+    <h3>What is sent to the sync server you choose:</h3>
     <ul>
       <li>Your KOReader user name, and an MD5 hash of your password (as KOReader itself sends)</li>
       <li>A randomly generated identifier for this installation of the app, and the app's name as the device</li>
       <li>For each EPUB, PDF or comic you read: your place in it (a page, or a chapter and a percentage) and a fingerprint calculated from the book's file</li>
     </ul>
     <br>
-    <h4>How it is handled:</h4>
+    <h3>How it is handled:</h3>
     <ul>
       <li>The fingerprint identifies the file, not the book. The book's title, author and contents are not sent</li>
       <li>The server filled in for you is KOReader's own (sync.koreader.rocks), run by the KOReader project, not by us. Its operator's privacy practices apply to what it receives. You can use your own server instead</li>
@@ -301,11 +239,51 @@
     <p>Email: <a href="mailto:expera.forge@gmail.com">expera.forge@gmail.com</a></p>
 
     <p class="closing">Your library stays yours.</p>
-  </main>
-
-  <footer>
-    <span>© 2026 Leaf &amp; Spine</span><span class="dot">·</span><a href="support.html">Support</a><span class="dot">·</span><span>Made for readers</span>
-  </footer>
-
+  </div></div></main><footer class="footer">
+ <div class="container">
+  <hr class="rule--double">
+  <div class="footer__grid">
+   <div class="footer__about">
+    <a class="wordmark" href="./" aria-label="Leaf &amp; Spine, home"><img src="img/icon-96.png" alt="" width="32" height="32" loading="lazy">Leaf &amp; Spine</a>
+    <p class="small muted">A calm reader for EPUB, PDF, comics and audiobooks, made by Aqeeb Rizwan.</p>
+   </div>
+   <div>
+    <h2>The app</h2>
+    <ul>
+     <li><a href="./#library">Your shelf</a></li>
+     <li><a href="./#rooms">Reading rooms</a></li>
+     <li><a href="./#premium">Free and Premium</a></li>
+     <li><a href="https://apps.apple.com/app/leaf-spine/id6758519785" rel="noopener">App Store</a></li>
+     <li><a href="https://play.google.com/store/apps/details?id=com.experaforge.leafandspine" rel="noopener">Google Play</a></li>
+    </ul>
+   </div>
+   <div>
+    <h2>Guides</h2>
+    <ul>
+     <li><a href="reading-resolution-2027/">2027 reading resolution</a></li>
+     <li><a href="calibre-ebook-reader/">Calibre on your phone</a></li>
+     <li><a href="self-hosted-ebook-reader/">Self-hosted libraries</a></li>
+     <li><a href="epub-reader/">EPUB reader</a></li>
+     <li><a href="audiobook-reader/">Audiobook player</a></li>
+     <li><a href="goodreads-storygraph-import/">From Goodreads or StoryGraph</a></li>
+    </ul>
+   </div>
+   <div>
+    <h2>Help</h2>
+    <ul>
+     <li><a href="support.html">Support</a></li>
+     <li><a href="privacy.html">Privacy policy</a></li>
+     <li><a href="mailto:expera.forge@gmail.com">expera.forge@gmail.com</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer__legal">
+   <span>&copy; 2026 Leaf &amp; Spine</span>
+   <span>App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</span>
+  </div>
+ </div>
+</footer>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
