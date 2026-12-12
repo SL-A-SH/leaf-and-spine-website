@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Your Calibre Library on iPhone and Android: Calibre OPDS Setup</title>
+<meta name="description" content="Start Calibre&#x27;s Content server, find its OPDS address, and browse, search and download your Calibre books in Leaf &amp; Spine on iPhone, iPad or Android.">
+<link rel="canonical" href="https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/">
+<meta name="theme-color" content="#efebe2">
+<meta name="author" content="Aqeeb Rizwan">
+<meta name="apple-itunes-app" content="app-id=6758519785">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Leaf &amp; Spine">
+<meta property="og:title" content="Read Your Calibre Library on iPhone and Android: Calibre OPDS Setup">
+<meta property="og:description" content="Start Calibre&#x27;s Content server, find its OPDS address, and browse, search and download your Calibre books in Leaf &amp; Spine on iPhone, iPad or Android.">
+<meta property="og:url" content="https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/">
+<meta property="og:image" content="https://sl-a-sh.github.io/leaf-and-spine-website/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leaf &amp; Spine: a 3D bookshelf and the fireplace reading room">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Read Your Calibre Library on iPhone and Android: Calibre OPDS Setup">
+<meta name="twitter:description" content="Start Calibre&#x27;s Content server, find its OPDS address, and browse, search and download your Calibre books in Leaf &amp; Spine on iPhone, iPad or Android.">
+<meta name="twitter:image" content="https://sl-a-sh.github.io/leaf-and-spine-website/img/og-home.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../img/icon-96.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/zilla-slab-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Your Calibre library, on your phone.",
+   "description": "Start Calibre's Content server, find its OPDS address, and browse, search and download your Calibre books in Leaf & Spine on iPhone, iPad or Android.",
+   "dateModified": "2026-12-12",
+   "datePublished": "2026-12-12",
+   "author": {
+    "@type": "Person",
+    "name": "Aqeeb Rizwan"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Leaf & Spine",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://sl-a-sh.github.io/leaf-and-spine-website/img/icon-512.png"
+    }
+   },
+   "mainEntityOfPage": "https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/",
+   "image": "https://sl-a-sh.github.io/leaf-and-spine-website/img/og-home.jpg",
+   "about": {
+    "@id": "https://sl-a-sh.github.io/leaf-and-spine-website/#app"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://sl-a-sh.github.io/leaf-and-spine-website/#app",
+   "name": "Leaf & Spine",
+   "alternateName": "Leaf & Spine: Reader & Tracker",
+   "description": "A calm, distraction-free reader for EPUB, PDF, CBZ and CBR comics and audiobooks, with a 3D bookshelf, highlights and notes, reading goals and streaks, and focus sessions in four reading rooms.",
+   "url": "https://sl-a-sh.github.io/leaf-and-spine-website/",
+   "image": "https://sl-a-sh.github.io/leaf-and-spine-website/img/icon-512.png",
+   "screenshot": [
+    "https://sl-a-sh.github.io/leaf-and-spine-website/img/app-shelf.webp",
+    "https://sl-a-sh.github.io/leaf-and-spine-website/img/app-reader.webp",
+    "https://sl-a-sh.github.io/leaf-and-spine-website/img/room-fireplace.webp"
+   ],
+   "applicationCategory": "BookApplication",
+   "operatingSystem": "iOS 16.4 or later, iPadOS 16.4 or later, Android 9 or later",
+   "author": {
+    "@type": "Person",
+    "name": "Aqeeb Rizwan"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Free",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium, monthly",
+     "price": "0.99",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium, yearly",
+     "price": "9.99",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium, lifetime",
+     "price": "14.99",
+     "priceCurrency": "USD"
+    }
+   ],
+   "installUrl": "https://apps.apple.com/app/leaf-spine/id6758519785",
+   "downloadUrl": [
+    "https://apps.apple.com/app/leaf-spine/id6758519785",
+    "https://play.google.com/store/apps/details?id=com.experaforge.leafandspine"
+   ],
+   "sameAs": [
+    "https://apps.apple.com/app/leaf-spine/id6758519785",
+    "https://play.google.com/store/apps/details?id=com.experaforge.leafandspine"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Leaf & Spine",
+     "item": "https://sl-a-sh.github.io/leaf-and-spine-website/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Calibre ebook reader",
+     "item": "https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does connecting Calibre need Premium?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Connecting your own servers, including Calibre, is part of Premium. Reading the books you download stays free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Calibre have to stay open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Calibre&rsquo;s Content server runs while Calibre is open, so keep it open while you browse and download. Books you have already added are on your phone and read without it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Calibre&rsquo;s wireless device connection instead?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Leaf &amp; Spine reads Calibre&rsquo;s OPDS catalogue from the Content server, not the Smart Device App connection. If you would rather sync a folder, put your library on a WebDAV share and connect that."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does a book say the format is not supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Calibre is offering it only as MOBI, AZW3 or another format Leaf &amp; Spine can&rsquo;t open. Convert it to EPUB in Calibre, then refresh the list in the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my reading progress go back to Calibre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Calibre has no reading-progress sync for apps. To keep your place between devices, use Premium backup, or KOReader sync if you also read on an e-reader."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+ <div class="container nav__inner">
+  <a class="wordmark" href="../" aria-label="Leaf &amp; Spine, home"><img src="../img/icon-96.png" alt="" width="32" height="32">Leaf &amp; Spine</a>
+  <nav aria-label="Main">
+   <ul class="nav__links">
+    <li class="nav__hide"><a href="../#rooms">Reading rooms</a></li>
+    <li class="nav__hide"><a href="../#premium">Premium</a></li>
+    <li class="nav__hide"><a href="../reading-resolution-2027/">2027 reading guide</a></li>
+    <li class="nav__hide"><a href="../support.html">Support</a></li>
+    <li><a class="btn btn--primary btn--small" href="../#download">Download</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="main">
+<header class="article-hero">
+ <div class="container article-hero__grid">
+  <div class="statement">
+   <h1>Your Calibre library, on your phone.</h1>
+   <p class="lead">Start Calibre's Content server, find its OPDS address, and browse, search and download your Calibre books in Leaf & Spine on iPhone, iPad or Android.</p>
+   <p class="byline">By Aqeeb Rizwan, who makes Leaf &amp; Spine. Updated 12 December 2026.</p>
+  </div>
+  <figure><div class="slot slot--card" data-slot="hero" data-kind="product" data-alt="Your servers in Leaf & Spine: connect an OPDS catalogue, a WebDAV folder or Audiobookshelf"><img src="../img/app-servers.webp" srcset="../img/app-servers-sm.webp 366w, ../img/app-servers.webp 732w" sizes="300px" width="732" height="1518" alt="Your servers in Leaf &amp; Spine: connect an OPDS catalogue, a WebDAV folder or Audiobookshelf" fetchpriority="high"></div><figcaption>Your servers, under Add books, then Connect. Calibre is an OPDS catalogue.</figcaption></figure>
+ </div>
+</header>
+<div class="container"><hr class="rule--double"></div>
+<div class="container article">
+ <nav class="toc" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#opds">What OPDS is</a></li>
+<li><a href="#server">Start the Content server</a></li>
+<li><a href="#connect">Add it to Leaf &amp; Spine</a></li>
+<li><a href="#calibre-web">Calibre-Web</a></li>
+<li><a href="#away">Reading away from home</a></li>
+<li><a href="#formats">Formats</a></li>
+<li><a href="#progress">Keeping your place</a></li></ol></nav>
+ <article class="prose">
+
+<h2 id="opds">What OPDS is</h2>
+<p class="dropcap">OPDS is a catalogue format for ebooks: a list of books with their covers, authors and download links, published by a server so that reading apps can browse it. Calibre publishes your whole library this way through its Content server, at the address of the server followed by <code>/opds</code>. Leaf &amp; Spine reads that catalogue, lets you search it as you type, and downloads the books you pick, so they read offline.</p>
+
+<h2 id="server">Start Calibre&rsquo;s Content server</h2>
+<ol class="steps">
+ <li><span>In Calibre on your computer, click <b>Connect/share</b> and choose <b>Start Content server</b>.</span></li>
+ <li><span>Check it works: open <code>http://127.0.0.1:8080</code> in a browser on the same computer. Calibre uses port 8080 unless you change it.</span></li>
+ <li><span>Click <b>Connect/share</b> again. The menu now shows the computer&rsquo;s address and port, for example <code>192.168.1.5, port 8080</code>. That is the address your phone will use.</span></li>
+ <li><span>Optional but wise: in <b>Preferences</b>, open <b>Sharing over the net</b> and require a user name and password.</span></li>
+ <li><span>If your computer asks whether to let Calibre accept connections, allow it on private networks.</span></li>
+</ol>
+<p class="note">The server runs while Calibre is open. Close Calibre and the phone can no longer reach it, though books you have downloaded stay on the phone.</p>
+
+<h2 id="connect">Add it to Leaf &amp; Spine</h2>
+<ol class="steps">
+ <li><span>Open <b>Add books</b>, then <b>Connect</b>. Connecting servers is part of Premium.</span></li>
+ <li><span>Choose <b>OPDS catalogue</b>.</span></li>
+ <li><span>Type the address with <code>/opds</code> on the end, for example <code>192.168.1.5:8080/opds</code>.</span></li>
+ <li><span>Add the user name and password if you set them in step 4, give the server a name, and tap <b>Connect</b>.</span></li>
+</ol>
+<figure><div class="slot" data-slot="calibre" data-kind="product" data-alt="A Calibre library in Leaf & Spine, listed by title with covers, a search box and checkboxes to pick books"><img src="../img/app-calibre.webp" srcset="../img/app-calibre-sm.webp 366w, ../img/app-calibre.webp 732w" sizes="(max-width: 60rem) 300px, 360px" width="732" height="1518" alt="A Calibre library in Leaf &amp; Spine, listed by title with covers, a search box and checkboxes to pick books" loading="lazy" decoding="async"></div><figcaption>A Calibre library listed by title. Tick the books you want and they download to your shelf.</figcaption></figure>
+<p>Your library appears as Calibre lays it out: by newest, title, author, series and tags. Search covers the whole library. Tap a book to download it; it lands on your shelf with its cover, and the spine takes its colour from that cover.</p>
+
+<h2 id="calibre-web">Using Calibre-Web instead</h2>
+<p>If you run Calibre-Web on a server or NAS, it publishes the same kind of catalogue. Choose <b>OPDS catalogue</b>, type the Calibre-Web address followed by <code>/opds</code> (Calibre-Web listens on port 8083 by default, so <code>your-server:8083/opds</code>), and sign in with your Calibre-Web user name and password.</p>
+
+<h2 id="away">Reading away from home</h2>
+<p>An address like <code>192.168.1.5</code> only works on your home network. To reach Calibre from elsewhere, put it behind an <code>https</code> address, through a reverse proxy or a private network such as a VPN, and use that address in the app. If you connect with a password over plain <code>http</code> outside your home network, Leaf &amp; Spine warns you, because the password would travel unencrypted.</p>
+
+<h2 id="formats">Formats to keep in Calibre</h2>
+<p>Leaf &amp; Spine opens EPUB and PDF books and CBZ and CBR comics. A book Calibre offers only as MOBI or AZW3 shows as not supported. Select it in Calibre, choose <b>Convert books</b>, set the output format to EPUB, and it appears in the catalogue as an EPUB.</p>
+<figure><div class="slot" data-slot="shelf" data-kind="product" data-alt="A 3D bookshelf in Leaf & Spine filled with classics, with progress under each spine"><img src="../img/app-shelf.webp" srcset="../img/app-shelf-sm.webp 366w, ../img/app-shelf.webp 732w" sizes="(max-width: 60rem) 300px, 360px" width="732" height="1482" alt="A 3D bookshelf in Leaf &amp; Spine filled with classics, with progress under each spine" loading="lazy" decoding="async"></div><figcaption>Books downloaded from a server join the same 3D shelf as everything else.</figcaption></figure>
+
+<h2 id="progress">Keeping your place</h2>
+<p>Calibre stores books, not your progress, so there is nothing to sync back to it. Leaf &amp; Spine keeps your place on the phone, and Premium backs it up to iCloud or Google Drive. If you also read on a KOReader e-reader, Premium can sync your place with KOReader, as long as both devices have the same file.</p>
+
+ </article>
+ <aside class="aside-cta" aria-label="Get the app"><b>Leaf &amp; Spine</b><p>Browse and search your Calibre library, then read offline.</p>
+<a class="btn btn--primary btn--small" href="https://apps.apple.com/app/leaf-spine/id6758519785" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></a>
+<a class="btn btn--secondary btn--small" href="https://play.google.com/store/apps/details?id=com.experaforge.leafandspine" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.68.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><span>Google Play</span></a></aside>
+</div>
+<section class="section" id="questions" aria-labelledby="questions-h">
+ <div class="container faq">
+  <h2 id="questions-h">Common questions.</h2>
+  <div class="faq__list">
+<details><summary>Does connecting Calibre need Premium?</summary><div><p>Yes. Connecting your own servers, including Calibre, is part of Premium. Reading the books you download stays free.</p></div></details>
+<details><summary>Does Calibre have to stay open?</summary><div><p>Calibre&rsquo;s Content server runs while Calibre is open, so keep it open while you browse and download. Books you have already added are on your phone and read without it.</p></div></details>
+<details><summary>Can I use Calibre&rsquo;s wireless device connection instead?</summary><div><p>No. Leaf &amp; Spine reads Calibre&rsquo;s OPDS catalogue from the Content server, not the Smart Device App connection. If you would rather sync a folder, put your library on a WebDAV share and connect that.</p></div></details>
+<details><summary>Why does a book say the format is not supported?</summary><div><p>Calibre is offering it only as MOBI, AZW3 or another format Leaf &amp; Spine can&rsquo;t open. Convert it to EPUB in Calibre, then refresh the list in the app.</p></div></details>
+<details><summary>Does my reading progress go back to Calibre?</summary><div><p>No. Calibre has no reading-progress sync for apps. To keep your place between devices, use Premium backup, or KOReader sync if you also read on an e-reader.</p></div></details>
+  </div>
+ </div>
+</section>
+<section class="section--s" aria-labelledby="more-h"><div class="container"><h2 id="more-h" class="display-s">Keep reading.</h2><div class="related"><a href="../self-hosted-ebook-reader/"><b>Kavita, Komga and other servers</b><span>The address to type for each one.</span></a>
+<a href="../epub-reader/"><b>Reading EPUBs in Leaf &amp; Spine</b><span>Typefaces, highlights and read-aloud.</span></a></div></div></section>
+</main>
+<footer class="footer">
+ <div class="container">
+  <hr class="rule--double">
+  <div class="footer__grid">
+   <div class="footer__about">
+    <a class="wordmark" href="../" aria-label="Leaf &amp; Spine, home"><img src="../img/icon-96.png" alt="" width="32" height="32" loading="lazy">Leaf &amp; Spine</a>
+    <p class="small muted">A calm reader for EPUB, PDF, comics and audiobooks, made by Aqeeb Rizwan.</p>
+   </div>
+   <div>
+    <h2>The app</h2>
+    <ul>
+     <li><a href="../#library">Your shelf</a></li>
+     <li><a href="../#rooms">Reading rooms</a></li>
+     <li><a href="../#premium">Free and Premium</a></li>
+     <li><a href="https://apps.apple.com/app/leaf-spine/id6758519785" rel="noopener">App Store</a></li>
+     <li><a href="https://play.google.com/store/apps/details?id=com.experaforge.leafandspine" rel="noopener">Google Play</a></li>
+    </ul>
+   </div>
+   <div>
+    <h2>Guides</h2>
+    <ul>
+     <li><a href="../reading-resolution-2027/">2027 reading resolution</a></li>
+     <li><a href="../calibre-ebook-reader/">Calibre on your phone</a></li>
+     <li><a href="../self-hosted-ebook-reader/">Self-hosted libraries</a></li>
+     <li><a href="../epub-reader/">EPUB reader</a></li>
+     <li><a href="../audiobook-reader/">Audiobook player</a></li>
+     <li><a href="../goodreads-storygraph-import/">From Goodreads or StoryGraph</a></li>
+    </ul>
+   </div>
+   <div>
+    <h2>Help</h2>
+    <ul>
+     <li><a href="../support.html">Support</a></li>
+     <li><a href="../privacy.html">Privacy policy</a></li>
+     <li><a href="mailto:expera.forge@gmail.com">expera.forge@gmail.com</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer__legal">
+   <span>&copy; 2026 Leaf &amp; Spine</span>
+   <span>App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</span>
+  </div>
+ </div>
+</footer>
+<script src="../js/site.js" defer></script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

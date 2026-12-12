@@ -1,0 +1,26 @@
+# Leaf & Spine
+
+> Leaf & Spine is a calm, distraction-free reading app for iPhone, iPad and Android. It opens EPUB, PDF, CBZ and CBR files and plays M4B and MP3 audiobooks, arranges them on a 3D bookshelf, and helps readers build a daily habit with goals, streaks and reminders. No account is needed; books, highlights, notes and progress stay on the device.
+
+- Free: EPUB, PDF, CBZ and CBR reading; highlights, notes, drawings and the Notebook; dictionary and translator; goals, streaks, streak freezes, reminders and widgets; free public-domain books from Project Gutenberg, Standard Ebooks and LibriVox; two themes; paper books added by ISBN barcode scan, search or by hand, with pages and minutes logged by hand.
+- Premium (from US$0.99 a month, $9.99 a year or $14.99 once): read-aloud with on-device voices; audiobooks; focus sessions in four reading rooms (fireplace, rainy window, beach, waterfall) with ambient sound; reading stats; backup to iCloud or Google Drive; your own servers (Calibre, Calibre-Web, Kavita, Komga, Jellyfin via OPDS, Audiobookshelf, WebDAV such as Nextcloud or a NAS) with progress sync for Audiobookshelf, Komga, Kavita and KOReader; your own fonts; importing a Goodreads or StoryGraph export (finished dates and reading status kept; ratings, reviews and shelves not); eight themes.
+- The app is in 18 languages: English, French, German, Italian, Spanish, Portuguese, Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Turkish, Arabic, Indonesian, Japanese and Korean.
+- Not supported: MOBI, AZW3 and DRM-protected store books; SMB shares.
+- Leaf & Spine does not sell or host books.
+
+## Pages
+
+- [Home](https://sl-a-sh.github.io/leaf-and-spine-website/): what the app does, free versus Premium, FAQ
+- [How to keep a reading resolution in 2027](https://sl-a-sh.github.io/leaf-and-spine-website/reading-resolution-2027/): goal setting, a minutes-a-day calculator, a year of free classics
+- [Calibre on your phone](https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/): starting Calibre's Content server and connecting over OPDS
+- [Self-hosted ebook reader](https://sl-a-sh.github.io/leaf-and-spine-website/self-hosted-ebook-reader/): addresses for Kavita, Komga, Calibre-Web, Jellyfin, Audiobookshelf and WebDAV
+- [EPUB reader](https://sl-a-sh.github.io/leaf-and-spine-website/epub-reader/): typefaces, highlights, notes and read-aloud
+- [Audiobook player](https://sl-a-sh.github.io/leaf-and-spine-website/audiobook-reader/): M4B, MP3, chapters, bookmarks, sleep timer, LibriVox
+- [Import from Goodreads or StoryGraph](https://sl-a-sh.github.io/leaf-and-spine-website/goodreads-storygraph-import/): exporting, importing, what comes over, tracking paper books
+- [Support](https://sl-a-sh.github.io/leaf-and-spine-website/support.html)
+- [Privacy policy](https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html)
+
+## Download
+
+- App Store: https://apps.apple.com/app/leaf-spine/id6758519785
+- Google Play: https://play.google.com/store/apps/details?id=com.experaforge.leafandspine
