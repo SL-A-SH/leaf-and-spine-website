@@ -22,3 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Public-domain EPUBs for screenshots (not part of the site)
+demo-library/
