@@ -62,7 +62,7 @@
    "@id": "https://sl-a-sh.github.io/leaf-and-spine-website/#app",
    "name": "Leaf & Spine",
    "alternateName": "Leaf & Spine: Reader & Tracker",
-   "description": "A calm, distraction-free reader for EPUB, PDF, CBZ and CBR comics and audiobooks, with a 3D bookshelf, highlights and notes, reading goals and streaks, and focus sessions in four reading rooms.",
+   "description": "A reading app for EPUB, PDF, CBZ and CBR comics and audiobooks, with a 3D bookshelf, highlights and notes, reading goals and streaks, and focus sessions in four reading rooms.",
    "url": "https://sl-a-sh.github.io/leaf-and-spine-website/",
    "image": "https://sl-a-sh.github.io/leaf-and-spine-website/img/icon-512.png",
    "screenshot": [
@@ -145,7 +145,7 @@
      "name": "Does Leaf &amp; Spine stream books from the server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Books you add are downloaded to your phone, so they open instantly and read offline. The server only needs to be on while you browse and download."
+      "text": "No. Books you add are downloaded to your phone, so they read offline. The server only needs to be on while you browse and download."
      }
     },
     {
@@ -241,7 +241,7 @@
 <figure><div class="slot" data-slot="comic" data-kind="product" data-alt="A panel from Little Nemo in Slumberland, zoomed in the Leaf & Spine comic reader"><img src="../img/app-comic.webp" srcset="../img/app-comic-sm.webp 366w, ../img/app-comic.webp 732w" sizes="(max-width: 60rem) 300px, 360px" width="732" height="791" alt="A panel from Little Nemo in Slumberland, zoomed in the Leaf &amp; Spine comic reader" loading="lazy" decoding="async"></div><figcaption>Little Nemo in Slumberland (Winsor McCay), one panel at a time.</figcaption></figure>
 
 <h2 id="calibre">Calibre and Calibre-Web</h2>
-<p>Both publish a catalogue at <code>/opds</code>. Calibre&rsquo;s Content server is started from Calibre itself and runs while Calibre is open; the <a href="../calibre-ebook-reader/">Calibre guide</a> walks through it step by step.</p>
+<p>Both publish a catalogue at <code>/opds</code>. You start Calibre&rsquo;s Content server from Calibre itself, and it runs while Calibre is open. The <a href="../calibre-ebook-reader/">Calibre guide</a> has the steps.</p>
 
 <h2 id="audiobookshelf">Audiobookshelf</h2>
 <p>Choose <b>Audiobookshelf</b> and type the address you open it at in a browser, usually <code>server:13378</code>. Sign in with your Audiobookshelf user name and password, or leave the user name empty and paste an API key as the password. You can browse each library, search across all of them, and download a book; one made of a file per chapter arrives as a single audiobook with its tracks.</p>
@@ -250,7 +250,7 @@
 <p>For a folder of books rather than a book server, use WebDAV. Nextcloud and ownCloud show the address under <b>Files</b>, then <b>Settings</b>, then <b>WebDAV</b>; on a NAS, turn on its WebDAV service and use the address it gives. Leaf &amp; Spine lists the folders, filters the one you are in as you type, and downloads EPUB, PDF, CBZ, CBR and audiobook files.</p>
 
 <h2 id="sync">Progress sync</h2>
-<p>With Premium, Leaf &amp; Spine can keep your place in step with Audiobookshelf, Komga, Kavita and KOReader. Turn it on in <b>Settings</b> under <b>Sync progress with my servers</b>; until then, <b>Sync now</b> works whenever you tap it. Where you are goes to the server, and a newer place there moves the book on your phone. An EPUB takes its place only from KOReader, at the start of its chapter.</p>
+<p>With Premium, Leaf &amp; Spine can keep your place in step with Audiobookshelf, Komga, Kavita and KOReader. Turn it on in <b>Settings</b> under <b>Sync progress with my servers</b>; until then, <b>Sync now</b> works whenever you tap it. The app sends your place to the server, and if the server has a newer place, your book moves to it. An EPUB takes its place only from KOReader, at the start of its chapter.</p>
 
 <h2 id="away">Away from home, and privacy</h2>
 <p>A home address like <code>192.168.1.20</code> works only on your network; away from it, use your server&rsquo;s <code>https</code> address. Server addresses and listings are sent only to that server. Passwords stay in your phone&rsquo;s keychain and are left out of backups, so restoring a backup on a new phone doesn&rsquo;t carry the keys to your NAS with it.</p>
@@ -265,7 +265,7 @@
   <h2 id="questions-h">Common questions.</h2>
   <div class="faq__list">
 <details><summary>Does connecting a server need Premium?</summary><div><p>Yes. Your own servers and progress sync are part of Premium. Reading what you download stays free.</p></div></details>
-<details><summary>Does Leaf &amp; Spine stream books from the server?</summary><div><p>No. Books you add are downloaded to your phone, so they open instantly and read offline. The server only needs to be on while you browse and download.</p></div></details>
+<details><summary>Does Leaf &amp; Spine stream books from the server?</summary><div><p>No. Books you add are downloaded to your phone, so they read offline. The server only needs to be on while you browse and download.</p></div></details>
 <details><summary>Can I connect an SMB or Windows file share?</summary><div><p>No. Leaf &amp; Spine speaks HTTP: OPDS, WebDAV and Audiobookshelf. Most NAS systems can share the same folder over WebDAV as well as SMB.</p></div></details>
 <details><summary>Where is my server password kept?</summary><div><p>In your phone&rsquo;s keychain, under that server. It is never put in a backup and never sent anywhere except to that server.</p></div></details>
 <details><summary>Which servers sync my reading progress?</summary><div><p>Audiobookshelf, Komga and Kavita, plus KOReader&rsquo;s sync. Turn it on in Settings under Sync progress with my servers.</p></div></details>
@@ -281,7 +281,7 @@
   <div class="footer__grid">
    <div class="footer__about">
     <a class="wordmark" href="../" aria-label="Leaf &amp; Spine, home"><img src="../img/icon-96.png" alt="" width="32" height="32" loading="lazy">Leaf &amp; Spine</a>
-    <p class="small muted">A calm reader for EPUB, PDF, comics and audiobooks, made by Aqeeb Rizwan.</p>
+    <p class="small muted">A reading app for EPUB, PDF, comics and audiobooks, made by Aqeeb Rizwan.</p>
    </div>
    <div>
     <h2>The app</h2>
