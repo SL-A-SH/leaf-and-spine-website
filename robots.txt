@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sl-a-sh.github.io/leaf-and-spine-website/sitemap.xml
+Sitemap: https://leafandspine.app/sitemap.xml

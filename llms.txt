@@ -10,15 +10,15 @@
 
 ## Pages
 
-- [Home](https://sl-a-sh.github.io/leaf-and-spine-website/): what the app does, free versus Premium, FAQ
-- [How to keep a reading resolution in 2027](https://sl-a-sh.github.io/leaf-and-spine-website/reading-resolution-2027/): goal setting, a minutes-a-day calculator, a year of free classics
-- [Calibre on your phone](https://sl-a-sh.github.io/leaf-and-spine-website/calibre-ebook-reader/): starting Calibre's Content server and connecting over OPDS
-- [Self-hosted ebook reader](https://sl-a-sh.github.io/leaf-and-spine-website/self-hosted-ebook-reader/): addresses for Kavita, Komga, Calibre-Web, Jellyfin, Audiobookshelf and WebDAV
-- [EPUB reader](https://sl-a-sh.github.io/leaf-and-spine-website/epub-reader/): typefaces, highlights, notes and read-aloud
-- [Audiobook player](https://sl-a-sh.github.io/leaf-and-spine-website/audiobook-reader/): M4B, MP3, chapters, bookmarks, sleep timer, LibriVox
-- [Import from Goodreads or StoryGraph](https://sl-a-sh.github.io/leaf-and-spine-website/goodreads-storygraph-import/): exporting, importing, what comes over, tracking paper books
-- [Support](https://sl-a-sh.github.io/leaf-and-spine-website/support.html)
-- [Privacy policy](https://sl-a-sh.github.io/leaf-and-spine-website/privacy.html)
+- [Home](https://leafandspine.app/): what the app does, free versus Premium, FAQ
+- [How to keep a reading resolution in 2027](https://leafandspine.app/reading-resolution-2027/): goal setting, a minutes-a-day calculator, a year of free classics
+- [Calibre on your phone](https://leafandspine.app/calibre-ebook-reader/): starting Calibre's Content server and connecting over OPDS
+- [Self-hosted ebook reader](https://leafandspine.app/self-hosted-ebook-reader/): addresses for Kavita, Komga, Calibre-Web, Jellyfin, Audiobookshelf and WebDAV
+- [EPUB reader](https://leafandspine.app/epub-reader/): typefaces, highlights, notes and read-aloud
+- [Audiobook player](https://leafandspine.app/audiobook-reader/): M4B, MP3, chapters, bookmarks, sleep timer, LibriVox
+- [Import from Goodreads or StoryGraph](https://leafandspine.app/goodreads-storygraph-import/): exporting, importing, what comes over, tracking paper books
+- [Support](https://leafandspine.app/support.html)
+- [Privacy policy](https://leafandspine.app/privacy.html)
 
 ## Download
 
