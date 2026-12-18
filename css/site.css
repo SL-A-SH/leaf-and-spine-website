@@ -320,3 +320,9 @@ a:hover { text-decoration-thickness: 2px; }
 .hero__notice{width:fit-content;align-self:start;justify-self:start}
 .close__visual--session { display: grid; gap: var(--space-xs); }
 .close__visual--session .slot { aspect-ratio: 732 / 1634; border: var(--rule-hair) solid var(--color-rule); }
+/* Keep long words inside the screen (audit 2026-12-18) */
+.prose, .hero__text, .prose--legacy .contact { grid-template-columns: minmax(0, 1fr); }
+.table code, .prose--legacy .contact a { overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; position: relative; }
+.table-scroll:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (max-width: 30rem) { .actions .btn { white-space: normal; } }
