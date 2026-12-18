@@ -1,6 +1,6 @@
 # Leaf & Spine website
 
-The marketing site for Leaf & Spine: a static site, no framework, served from GitHub Pages.
+The marketing site for Leaf & Spine: a static site, no framework, served from GitHub Pages at https://leafandspine.app/.
 
 ## Pages
 
@@ -42,9 +42,11 @@ npm run deploy
 
 `predeploy` runs `tools/build-dist.mjs`, which copies the pages and assets into `dist/` and inlines the CSS imports; `gh-pages` publishes `dist/`.
 
-## Moving to your own domain
+## Domain
 
-The absolute address `https://sl-a-sh.github.io/leaf-and-spine-website/` appears in each page's canonical link, Open Graph tags and structured data, and in `sitemap.xml`, `robots.txt` and `llms.txt`. Replace it everywhere (one find-and-replace), add a `CNAME` file with the domain, and resubmit the sitemap in Google Search Console.
+The site is served at `https://leafandspine.app/` (registered at Cloudflare, DNS only: four A records to GitHub Pages and a `www` CNAME to `sl-a-sh.github.io`). That address appears in each page's canonical link, Open Graph tags and structured data, and in `sitemap.xml`, `robots.txt` and `llms.txt`.
+
+`CNAME` holds the domain. `tools/build-dist.mjs` copies it into `dist/`, because `gh-pages` replaces the whole published branch on every deploy; without it, each deploy would remove the custom domain. The old `https://sl-a-sh.github.io/leaf-and-spine-website/` address redirects here, so links in older app versions and store listings keep working as long as the repository name and the custom domain setting stay as they are.
 
 ## Swapping pictures
 

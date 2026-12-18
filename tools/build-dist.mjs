@@ -20,6 +20,8 @@ const items = [
   "js", "fonts", "img", "media",
   // search and sharing
   "robots.txt", "sitemap.xml", "llms.txt", "site.webmanifest",
+  // custom domain: gh-pages replaces the whole branch, so CNAME must ship with every deploy
+  "CNAME",
 ];
 for (const item of items) {
   cpSync(join(root, item), join(dist, item), { recursive: true });
